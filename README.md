@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Nathanael 👋
 
-<!--
-**NathanaelGun/NathanaelGun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Informatics Student at ITB
 
-Here are some ideas to get you started:
+## Interests
+- Software Engineering
+- Building with AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Data Science
+- Web Development
+
+## Tech Stack
+- Languages: Python, C++, TypeScript
+- Tools: Git, GitHub, VS Code, Vite
