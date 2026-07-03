@@ -13,3 +13,8 @@ Informatics Student at ITB
 ## Tech Stack
 - Languages: Python, C++, TypeScript
 - Tools: Git, GitHub, VS Code, Vite
+
+## Let's Connect
+- [LinkedIn](https://linkedin.com/in/nathanael-gunawan-118949317/)
+- [Instagram](https://www.instagram.com/nathangunawan__/)
+- [Portfolio]()
